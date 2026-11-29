@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 25,
+  "catalogVersion": 26,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -27,7 +27,8 @@
       "id": "flor-1-65grs",
       "name": "Flor compacta",
       "grams": 65,
-      "image": "flor-1-65grs.jpg"
+      "image": "flor-1-65grs.jpg",
+      "price": 60
     },
     {
       "id": "flor-1-75grs",
