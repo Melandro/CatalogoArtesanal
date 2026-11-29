@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 43,
+  "catalogVersion": 44,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -154,7 +154,7 @@
       "name": "Redondo relieve",
       "grams": 130,
       "image": "redondo-relieve-130grs.jpg",
-      "price": 100
+      "price": 90
     },
     {
       "id": "relajante-100grs",
