@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 40,
+  "catalogVersion": 41,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -132,7 +132,8 @@
       "id": "rectangulo-liso-100grs",
       "name": "Base rectangular sin relieve",
       "grams": 100,
-      "image": "rectangulo-liso-100grs.jpg"
+      "image": "rectangulo-liso-100grs.jpg",
+      "price": 80
     },
     {
       "id": "rectangulo-relieve-100grs",
