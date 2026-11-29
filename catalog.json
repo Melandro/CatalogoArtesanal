@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 37,
+  "catalogVersion": 38,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -105,7 +105,7 @@
       "name": "Óvalo masajeador",
       "grams": 130,
       "image": "masajeador-130grs.jpg",
-      "price": 120
+      "price": 90
     },
     {
       "id": "ovalado-20grs",
