@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 41,
+  "catalogVersion": 42,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -139,7 +139,8 @@
       "id": "rectangulo-relieve-100grs",
       "name": "Rectángulo con ondas",
       "grams": 100,
-      "image": "rectangulo-relieve-100grs.jpg"
+      "image": "rectangulo-relieve-100grs.jpg",
+      "price": 80
     },
     {
       "id": "redondo-50grs",
