@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 39,
+  "catalogVersion": 40,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -125,7 +125,8 @@
       "id": "panal-65grs",
       "name": "Hexágono",
       "grams": 65,
-      "image": "panal-65grs.jpg"
+      "image": "panal-65grs.jpg",
+      "price": 60
     },
     {
       "id": "rectangulo-liso-100grs",
