@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 36,
+  "catalogVersion": 37,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -96,8 +96,9 @@
     {
       "id": "flor-relieve-4-90grs",
       "name": "Base redonda rama en relieve",
-      "grams": 90,
-      "image": "flor-relieve-4-90grs.jpg"
+      "grams": 85,
+      "image": "flor-relieve-4-90grs.jpg",
+      "price": 70
     },
     {
       "id": "masajeador-130grs",
