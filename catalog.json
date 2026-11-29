@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 38,
+  "catalogVersion": 39,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -118,7 +118,8 @@
       "id": "ovalado-relieve-100grs",
       "name": "Base ovalada con hoja en relieve",
       "grams": 100,
-      "image": "ovalado-relieve-100grs.jpg"
+      "image": "ovalado-relieve-100grs.jpg",
+      "price": 80
     },
     {
       "id": "panal-65grs",
