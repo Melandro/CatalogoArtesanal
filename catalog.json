@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 33,
+  "catalogVersion": 34,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -21,7 +21,7 @@
       "name": "Base cuadrada con hoja en relieve",
       "grams": 100,
       "image": "cuadrado-relieve-100grs.jpg",
-      "price": 70
+      "price": 80
     },
     {
       "id": "flor-1-65grs",
