@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 27,
+  "catalogVersion": 28,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -33,7 +33,7 @@
     {
       "id": "flor-1-75grs",
       "name": "Molinete",
-      "grams": 75,
+      "grams": 70,
       "image": "flor-1-75grs.jpg",
       "price": 60
     },
