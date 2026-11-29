@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 31,
+  "catalogVersion": 32,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -69,7 +69,8 @@
       "id": "flor-4-65grs",
       "name": "Flor tipo margarita",
       "grams": 65,
-      "image": "flor-4-65grs.jpg"
+      "image": "flor-4-65grs.jpg",
+      "price": 60
     },
     {
       "id": "flor-relieve-1-90grs",
