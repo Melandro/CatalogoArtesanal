@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 34,
+  "catalogVersion": 35,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -82,8 +82,9 @@
     {
       "id": "flor-relieve-2-90grs",
       "name": "Base redonda flores pequeñas",
-      "grams": 90,
-      "image": "flor-relieve-2-90grs.jpg"
+      "grams": 85,
+      "image": "flor-relieve-2-90grs.jpg",
+      "price": 70
     },
     {
       "id": "flor-relieve-3-90grs",
