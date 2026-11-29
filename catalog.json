@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 42,
+  "catalogVersion": 43,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -146,7 +146,8 @@
       "id": "redondo-50grs",
       "name": "Disco redondo liso",
       "grams": 50,
-      "image": "redondo-50grs.jpg"
+      "image": "redondo-50grs.jpg",
+      "price": 50
     },
     {
       "id": "redondo-relieve-130grs",
