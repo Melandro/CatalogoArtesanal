@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 29,
+  "catalogVersion": 30,
   "versionName": "1.2.0.20261128",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -54,8 +54,9 @@
     {
       "id": "flor-2-75grs",
       "name": "Tulipán de tres pétalos",
-      "grams": 75,
-      "image": "flor-2-75grs.jpg"
+      "grams": 70,
+      "image": "flor-2-75grs.jpg",
+      "price": 60
     },
     {
       "id": "flor-3-65grs",
