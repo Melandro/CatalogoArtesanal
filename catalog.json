@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 46,
+  "catalogVersion": 47,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -1318,6 +1318,20 @@
       "applyDiscount": true,
       "categoryId": "aceites-con-proposito",
       "subcategoryId": null,
+      "secondaryImages": []
+    },
+    {
+      "id": "kit-esencial",
+      "name": "Kit Esencial",
+      "title": "Kit Esencial",
+      "description": "1 jabón infalible de 50 gramos <BR>1 crema de sábila de bolsillo de 50 ml",
+      "price": 60,
+      "priceStatus": "verified",
+      "categoryId": "jabones",
+      "subcategoryId": [
+        "infalible"
+      ],
+      "molds": [],
       "secondaryImages": []
     }
   ],
