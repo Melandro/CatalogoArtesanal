@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 47,
+  "catalogVersion": 48,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -1332,6 +1332,19 @@
         "infalible"
       ],
       "molds": [],
+      "secondaryImages": []
+    },
+    {
+      "id": "kit-bloom",
+      "name": "Kit Bloom",
+      "title": "Kit Bloom",
+      "description": "2 Jabones a elegir de 50, 65 u 80 gramos<BR>un porta jabón de sisal",
+      "price": 150,
+      "priceStatus": "verified",
+      "categoryId": "jabones",
+      "subcategoryId": [
+        "artesanales"
+      ],
       "secondaryImages": []
     }
   ],
