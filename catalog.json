@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 45,
-  "versionName": "1.2.0.20261130",
+  "catalogVersion": 46,
+  "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
     "currency": "MXN",
@@ -1306,6 +1306,18 @@
         }
       ],
       "primaryImage": "kit-navideno-figuritas-2d4e99ed.jpg",
+      "secondaryImages": []
+    },
+    {
+      "id": "kit-aceite-con-proposito",
+      "name": "Kit Aceite con propósito",
+      "title": "Kit aceite con propósito",
+      "description": "1. Jabón Aromático pera vainilla <BR>1. kit 3 aceite con propósito de 5 ml",
+      "price": 150,
+      "priceStatus": "verified",
+      "applyDiscount": true,
+      "categoryId": "aceites-con-proposito",
+      "subcategoryId": null,
       "secondaryImages": []
     }
   ],
