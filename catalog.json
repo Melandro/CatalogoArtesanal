@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 65,
+  "catalogVersion": 66,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -193,6 +193,7 @@
       "name": "Campana Navideña",
       "grams": 50,
       "image": "campana-50grs.jpg",
+      "price": 50,
       "explicitOnly": true
     },
     {
