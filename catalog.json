@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 54,
+  "catalogVersion": 55,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -966,13 +966,10 @@
       "name": "🌿 Equanimidad",
       "title": "Sinergia de Aromaterapia · 10 ml",
       "description": "Equanimidad es una sinergia de aromaterapia elaborada con aceites esenciales orgánicos de lima, pachuli y sándalo, creada para acompañarte en momentos donde buscas equilibrio emocional, claridad mental y serenidad interior.<BR>Su aroma es fresco, terroso y profundamente reconfortante, ideal para pausar, respirar y volver al centro.<BR>Perfecta para usar en difusor, rituales personales o como apoyo en prácticas de meditación y autocuidado.<BR>🌱 ¿Para qué sirve cada ingrediente?<BR>🍋 Lima:<BR>- Aporta alegría, ligereza y energía positiva<BR>- Ayuda a disipar el cansancio mental y el desánimo<BR>- Favorece la claridad y el buen ánimo<BR>🌿 Pachuli:<BR>- Aceite profundamente equilibrante y enraizante<BR>- Ayuda a estabilizar emociones intensas y ansiedad<BR>- Conecta con la presencia y la seguridad interior<BR>🌳 Sándalo:<BR>- Promueve la calma profunda y la introspección<BR>- Ideal para meditación y momentos de quietud<BR>- Aporta sensación de paz, orden emocional y armonía",
-      "price": 200,
+      "price": 180,
       "priceStatus": "verified",
-      "applyDiscount": false,
       "discountMinQty": 0,
-      "categoryId": [
-        "aceites-con-proposito"
-      ],
+      "categoryId": "aceites-con-proposito",
       "subcategoryId": null,
       "primaryImage": "equanimidad.jpg",
       "secondaryImages": []
