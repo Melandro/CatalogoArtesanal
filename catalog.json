@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 49,
+  "catalogVersion": 50,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -1348,7 +1348,16 @@
       "subcategoryId": [
         "artesanales"
       ],
-      "secondaryImages": []
+      "primaryImage": "kit-bloom-d0c56cdd.jpg",
+      "secondaryImages": [
+        "_01-9c7c8ada.jpg",
+        "_02-0ca7497d.jpg",
+        "_03-6173e20f.jpg",
+        "_04-95676daa.jpg",
+        "_05-47e94377.jpg",
+        "_06-5170664f.jpg",
+        "_07-e4fe452f.jpg"
+      ]
     }
   ],
   "promotions": [
