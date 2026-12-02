@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 56,
+  "catalogVersion": 57,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -992,13 +992,10 @@
       "name": "🌿 Concentración",
       "title": "Sinergia de Aromaterapia · 10 ml",
       "description": "Concentración es una sinergia de aromaterapia elaborada con aceites esenciales orgánicos de menta, eucalipto, lemongrass y romero, formulada para estimular la mente, mejorar el enfoque y favorecer la claridad mental.<BR>Su aroma es fresco, herbal y revitalizante, ideal para momentos de estudio, trabajo o actividades que requieren atención y lucidez.<BR>Perfecta para usar en difusor, espacios de trabajo o rutinas donde se busca energía mental y productividad consciente.<BR>🌱 ¿Para qué sirve cada ingrediente?<BR>🌿 Menta:<BR>- Estimula la mente y mejora la atención y el enfoque<BR>- Aporta sensación de frescura y energía<BR>- Ayuda a despejar la fatiga mental<BR>🌬️ Eucalipto:<BR>- Favorece la claridad mental y respiratoria<BR>- Ayuda a liberar la sensación de saturación o confusión<BR>- Aporta una sensación de amplitud y orden<BR>🍃 Lemongrass:<BR>- Activa y revitaliza sin generar ansiedad<BR>- Ayuda a mantener la mente alerta y centrada<BR>- Aporta equilibrio entre energía y calma<BR>🌱 Romero:<BR>- Tradicionalmente asociado con la memoria y la concentración<BR>- Estimula el pensamiento claro y organizado<BR>- Apoya la productividad mental",
-      "price": 200,
+      "price": 180,
       "priceStatus": "verified",
-      "applyDiscount": false,
       "discountMinQty": 0,
-      "categoryId": [
-        "aceites-con-proposito"
-      ],
+      "categoryId": "aceites-con-proposito",
       "subcategoryId": null,
       "primaryImage": "concentracion.jpg",
       "secondaryImages": []
