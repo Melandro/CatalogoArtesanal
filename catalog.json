@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 68,
+  "catalogVersion": 69,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -217,6 +217,7 @@
       "name": "Copo de Nieve",
       "grams": 80,
       "image": "copo-nieve-80grs.jpg",
+      "price": 70,
       "explicitOnly": true
     },
     {
