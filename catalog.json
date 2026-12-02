@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 69,
+  "catalogVersion": 70,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -225,6 +225,7 @@
       "name": "Estrella Navideña Grande",
       "grams": 80,
       "image": "estrella-bis-80grs.jpg",
+      "price": 70,
       "explicitOnly": true
     },
     {
