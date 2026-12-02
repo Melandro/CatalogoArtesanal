@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 70,
-  "versionName": "1.2.0.20261201",
+  "catalogVersion": 71,
+  "versionName": "1.2.0.20261202",
   "business": {
     "name": "Carolina Miel y Sábila",
     "currency": "MXN",
@@ -290,6 +290,13 @@
       "grams": 20,
       "image": "flores-pequenas-20gr-20grs-4e2fc884.jpg",
       "price": 15
+    },
+    {
+      "id": "flor-de-5-petalos-50grs",
+      "name": "Flor de 5 pétalos",
+      "grams": 50,
+      "image": "flor-de-5-petalos-50grs-8185d58b.jpg",
+      "price": 50
     }
   ],
   "priceLists": [
