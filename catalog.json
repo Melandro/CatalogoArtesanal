@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 60,
+  "catalogVersion": 61,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -1334,6 +1334,19 @@
         "_05-47e94377.jpg",
         "_06-5170664f.jpg",
         "_07-e4fe452f.jpg"
+      ]
+    },
+    {
+      "id": "kit-aceite-con-proposito-2",
+      "name": "Kit Aceite con propósito",
+      "description": "Contiene <BR>1 aceite con propósito de lavanda y romero, antiestrés de 5ml<BR>1 aceite con propósito de limón, naranja y menta, energético de 5ml<BR>1 aceite con propósito dee jazmín, rosas y sándalo, relajante para dormir de 5ml",
+      "price": 100,
+      "priceStatus": "verified",
+      "categoryId": "aceites-con-proposito",
+      "subcategoryId": null,
+      "primaryImage": "kit-aceite-con-proposito-2-467dae26.jpg",
+      "secondaryImages": [
+        "_01-c70dfa79.jpg"
       ]
     }
   ],
