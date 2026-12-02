@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 66,
+  "catalogVersion": 67,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -201,6 +201,7 @@
       "name": "Bota Navideña",
       "grams": 50,
       "image": "bota-50grs.jpg",
+      "price": 50,
       "explicitOnly": true
     },
     {
