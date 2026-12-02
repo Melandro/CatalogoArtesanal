@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 53,
+  "catalogVersion": 54,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -950,13 +950,11 @@
       "name": "Aceite Energético",
       "title": "5ml, 10 ml y 30 ml",
       "description": "⚡Naranja, limón y menta para energía, ánimo y claridad mental. Perfecto para iniciar el día con fuerza. Presentaciones de 5 ml, 10 ml y 30 ml.",
-      "price": 100,
+      "price": 90,
       "priceStatus": "verified",
       "applyDiscount": true,
       "discountMinQty": 0,
-      "categoryId": [
-        "aceites-con-proposito"
-      ],
+      "categoryId": "aceites-con-proposito",
       "subcategoryId": null,
       "primaryImage": "aceite-energetico.jpg",
       "secondaryImages": [
