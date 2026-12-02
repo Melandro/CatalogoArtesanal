@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 61,
+  "catalogVersion": 62,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -161,6 +161,7 @@
       "name": "Mano de Fátima",
       "grams": 100,
       "image": "relajante-100grs.jpg",
+      "price": 80,
       "explicitOnly": true
     },
     {
