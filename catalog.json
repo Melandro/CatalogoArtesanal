@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 50,
+  "catalogVersion": 51,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -1318,6 +1318,7 @@
       "applyDiscount": true,
       "categoryId": "aceites-con-proposito",
       "subcategoryId": null,
+      "primaryImage": "kit-aceite-con-proposito-a09089d3.jpg",
       "secondaryImages": []
     },
     {
