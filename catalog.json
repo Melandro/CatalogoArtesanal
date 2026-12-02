@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 52,
+  "catalogVersion": 53,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -936,13 +936,11 @@
       "name": "Aceite Antiestrés",
       "title": "🌿5ml, 10 ml y 30 ml",
       "description": "Lavanda y romero para aliviar ansiedad, dolores de cabeza y molestias menstruales. Promueve equilibrio y relajación. Presentaciones de 5 ml, 10 ml y 30 ml.",
-      "price": 100,
+      "price": 90,
       "priceStatus": "verified",
       "applyDiscount": true,
       "discountMinQty": 0,
-      "categoryId": [
-        "aceites-con-proposito"
-      ],
+      "categoryId": "aceites-con-proposito",
       "subcategoryId": null,
       "primaryImage": "aceite-antiestres.jpg",
       "secondaryImages": []
