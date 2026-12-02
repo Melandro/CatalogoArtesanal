@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 55,
+  "catalogVersion": 56,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -979,13 +979,10 @@
       "name": "🌿 Júbilo",
       "title": "Sinergia de Aromaterapia · 10 ml",
       "description": "Sinergia de Aromaterapia · 10 ml<BR>Júbilo es una sinergia de aromaterapia elaborada con aceites esenciales orgánicos de bergamota, ylang ylang y geranio, diseñada para elevar el ánimo, reconectar con la alegría y armonizar las emociones.<BR>Su aroma es floral, luminoso y suavemente cítrico, ideal para momentos en los que deseas sentir ligereza, optimismo y bienestar emocional.<BR>Perfecta para usar en difusor, rituales de autocuidado o para acompañar espacios donde se busca una energía cálida y positiva.<BR>🌱 ¿Para qué sirve cada ingrediente?<BR>🍊 Bergamota:<BR>- Eleva el estado de ánimo y aporta sensación de alegría y optimismo<BR>- Ayuda a reducir el estrés y la tensión emocional<BR>- Favorece la claridad mental y la energía positiva<BR>🌼 Ylang Ylang:<BR>- Aceite profundamente armonizante y relajante<BR>- Ayuda a liberar emociones reprimidas<BR>- Promueve el gozo, la autoestima y la conexión emocional<BR>🌸 Geranio:<BR>- Equilibra emociones y estados de ánimo<BR>- Apoya en procesos de estabilidad emocional y bienestar<BR>- Aporta sensación de suavidad, contención y armonía interior",
-      "price": 200,
+      "price": 180,
       "priceStatus": "verified",
-      "applyDiscount": false,
       "discountMinQty": 0,
-      "categoryId": [
-        "aceites-con-proposito"
-      ],
+      "categoryId": "aceites-con-proposito",
       "subcategoryId": null,
       "primaryImage": "jubilo.jpg",
       "secondaryImages": []
