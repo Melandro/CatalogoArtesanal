@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 71,
+  "catalogVersion": 72,
   "versionName": "1.2.0.20261202",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -1363,6 +1363,22 @@
       "primaryImage": "kit-aceite-con-proposito-2-467dae26.jpg",
       "secondaryImages": [
         "_01-c70dfa79.jpg"
+      ]
+    },
+    {
+      "id": "jabon-luz-de-miel",
+      "name": "Jabón Luz de Miel",
+      "title": "Luz de Miel",
+      "description": "Jabón Luz de Miel | 50 g<BR><BR>Jabón artesanal elaborado con miel, sábila, vitamina C y vitamina E. Su fórmula ofrece una limpieza suave, ayuda a mantener la piel hidratada y aporta luminosidad, dejando una agradable sensación de suavidad y frescura. Ideal para el cuidado diario de tu piel.",
+      "price": 15,
+      "priceStatus": "verified",
+      "applyDiscount": true,
+      "categoryId": "jabones",
+      "subcategoryId": null,
+      "priceList": "purificantes-revitalizantes",
+      "primaryImage": "jabon-luz-de-miel-0f6f4b9f.jpg",
+      "secondaryImages": [
+        "_01-97be4f79.jpg"
       ]
     }
   ],
