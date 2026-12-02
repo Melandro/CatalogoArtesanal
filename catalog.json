@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 48,
+  "catalogVersion": 49,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -1332,7 +1332,10 @@
         "infalible"
       ],
       "molds": [],
-      "secondaryImages": []
+      "primaryImage": "kit-esencial-61a91e9d.jpg",
+      "secondaryImages": [
+        "_01-714e78d0.jpg"
+      ]
     },
     {
       "id": "kit-bloom",
