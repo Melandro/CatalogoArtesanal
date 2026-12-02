@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 62,
+  "catalogVersion": 63,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -169,6 +169,7 @@
       "name": "Redondo rodaja naranja",
       "grams": 100,
       "image": "rodaja-citrico-100grs.jpg",
+      "price": 80,
       "explicitOnly": true
     },
     {
