@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 64,
+  "catalogVersion": 65,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -185,6 +185,7 @@
       "name": "Santa Claus",
       "grams": 50,
       "image": "santa-claus-50grs.jpg",
+      "price": 50,
       "explicitOnly": true
     },
     {
