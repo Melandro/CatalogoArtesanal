@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 51,
+  "catalogVersion": 52,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -922,13 +922,11 @@
       "name": "Aceite Relajante",
       "title": "🌜5ml, 10 ml y 30 ml",
       "description": "Blend relajante con jazmín, rosas y sándalo. Calma la mente, reduce el estrés y favorece un descanso profundo. Presentaciones de 5 ml, 10 ml y 30 ml.",
-      "price": 100,
+      "price": 90,
       "priceStatus": "verified",
       "applyDiscount": true,
       "discountMinQty": 0,
-      "categoryId": [
-        "aceites-con-proposito"
-      ],
+      "categoryId": "aceites-con-proposito",
       "subcategoryId": null,
       "primaryImage": "aceite-relajante.jpg",
       "secondaryImages": []
