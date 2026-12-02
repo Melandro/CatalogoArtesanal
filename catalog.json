@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 63,
+  "catalogVersion": 64,
   "versionName": "1.2.0.20261201",
   "business": {
     "name": "Carolina Miel y Sábila",
@@ -177,6 +177,7 @@
       "name": "Arbolito Navidad",
       "grams": 50,
       "image": "arbolito-50grs.jpg",
+      "price": 50,
       "explicitOnly": true
     },
     {
