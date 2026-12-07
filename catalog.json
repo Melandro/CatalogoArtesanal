@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 72,
-  "versionName": "1.2.0.20261202",
+  "catalogVersion": 73,
+  "versionName": "1.2.0.20261207",
   "business": {
     "name": "Carolina Miel y Sábila",
     "currency": "MXN",
-    "source": "Datos de nombre, descripción e imagen obtenidos de las páginas públicas de https://www.carolinamielysabila.com. Los precios no están disponibles públicamente y quedan pendientes de verificación con el negocio."
+    "source": "Datos de nombre, descripción e imagen obtenidos de las páginas públicas de https://www.carolinamielysabila.com. Los precios no están disponibles públicamente y quedan pendientes de verificación con el negocio.",
+    "whatsapp": "524776461444"
   },
   "show-in-home": [
     "jabon-infalible",
