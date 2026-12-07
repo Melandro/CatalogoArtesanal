@@ -4,7 +4,7 @@
   "ordersEndpoint": "https://script.google.com/macros/s/AKfycbyz5mYwLNDQvC5hnEcidyFqBM7vwRjThqCoSeJASbWw5-wnj4FPzRjFz_Kj2MGZWdeP/exec",
   "apps": {
     "cliente": {
-      "versionCode": 4,
+      "versionCode": 5,
       "versionName": "1.2.1",
       "downloadUrl": "https://github.com/Melandro/CatalogoArtesanal/releases/latest/download/app-release.apk",
       "notes": "",
